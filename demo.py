@@ -184,14 +184,7 @@ class AugmentationDemo:
                 print(f"Skipping save for {name}: {e}")
 
         # Save contact sheet
-        sheet = build_contact_sheet_bgr(
-            panels=panels,
-            cell_w=orig_w,
-            cell_h=orig_h,
-            ncols=self.ncols,
-            pad=16,
-            header_h=42,
-        )
+        sheet = build_contact_sheet_bgr(panels=panels, cell_w=orig_w, cell_h=orig_h, pad=16, header_h=42)
         cv2.imwrite(str(out_dir / contact_sheet_name), sheet)
 
         return out_dir

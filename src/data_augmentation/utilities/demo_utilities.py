@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 from typing import Union
-import math
+from math import sqrt, ceil, floor
 
 import numpy as np
 import cv2
@@ -30,21 +30,15 @@ def _resize_to(out: np.ndarray, *, w: int, h: int) -> np.ndarray:
     return cv2.resize(out, (w, h), interpolation=cv2.INTER_LINEAR)
 
 
-def build_contact_sheet_bgr(
-        *,
-        panels: list[tuple[str, np.ndarray]],  # (title, BGR uint8 image)
-        cell_w: int,
-        cell_h: int,
-        ncols: int,
-        pad: int = 16,
-        header_h: int = 42,
-) -> np.ndarray:
+def build_contact_sheet_bgr(*, panels: list[tuple[str, np.ndarray]], cell_w: int, cell_h: int, pad: int = 16,
+                            header_h: int = 42) -> np.ndarray:
     """
     Build a single BGR uint8 contact sheet with titles.
     """
-    ncols = max(1, int(ncols))
+    max_ncols = 6
+    ncols = min(ceil(sqrt(len(panels))) + 1, max_ncols)
     n = len(panels)
-    nrows = math.ceil(n / ncols)
+    nrows = ceil(n / ncols)
 
     sheet_w = pad + ncols * (cell_w + pad)
     sheet_h = pad + nrows * (header_h + cell_h + pad)

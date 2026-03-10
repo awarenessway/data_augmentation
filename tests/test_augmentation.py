@@ -2,8 +2,9 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
-
 import numpy as np
+
+from data_augmentation import AugmentationType, AugmentationFactory
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 # Prefer installed package; otherwise use src for editable/development.
@@ -13,14 +14,18 @@ _src = PROJECT_ROOT / "src"
 if _src.is_dir() and str(_src) not in sys.path:
     sys.path.insert(0, str(_src))
 
-from data_augmentation import AugmentationFactory, AugmentationType
 
 # Folder containing images to use for tests and contact sheets.
 INPUT_DIR = Path("/home/filippo/work/datasets/real_images/img_align_celeba")
 OUTPUT_DIR = PROJECT_ROOT / "test_results"
 DEFAULT_STRENGTH = 6
 
-ALL_CATEGORIES = [AugmentationType.PHOTOMETRIC, AugmentationType.COMPRESSION_AND_CODEC]
+ALL_CATEGORIES = [
+    AugmentationType.PHOTOMETRIC,
+    AugmentationType.COMPRESSION_AND_CODEC,
+    AugmentationType.BLUR_AND_NOISE,
+    AugmentationType.FREQUENCY_DOMAIN,
+]
 
 
 def _factory(seed: int = 42, min_strength: int = 3, max_strength: int = 7) -> AugmentationFactory:
@@ -66,7 +71,7 @@ def generate_sheet(
             out = out[0]
         panels.append((getattr(aug, "name", aug.__class__.__name__), ensure_uint8(np.asarray(out))))
 
-    sheet = build_contact_sheet_bgr(panels=panels, cell_w=w, cell_h=h, ncols=3, pad=16, header_h=42)
+    sheet = build_contact_sheet_bgr(panels=panels, cell_w=w, cell_h=h, pad=16, header_h=42)
     output_dir.mkdir(parents=True, exist_ok=True)
     out_path = output_dir / f"{image_path.stem}_strength{strength}.jpg"
     cv2.imwrite(str(out_path), sheet)
@@ -108,7 +113,7 @@ def generate_strength_sheets(
             if isinstance(out, (list, tuple)):
                 out = out[0]
             panels.append((getattr(aug, "name", aug.__class__.__name__), ensure_uint8(np.asarray(out))))
-        sheet = build_contact_sheet_bgr(panels=panels, cell_w=w, cell_h=h, ncols=3, pad=16, header_h=42)
+        sheet = build_contact_sheet_bgr(panels=panels, cell_w=w, cell_h=h, pad=16, header_h=42)
         cv2.imwrite(str(folder / f"strength{s}.jpg"), sheet)
     return folder
 

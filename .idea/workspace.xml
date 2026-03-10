@@ -5,29 +5,44 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="40606b39-f12d-4e95-a1bc-4c6184c57d20" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/dataAugmentation.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/compression_and_codec/H26.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/compression_and_codec/bitrate_reduction.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/compression_and_codec/jpeg_compression.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/compression_and_codec/utilities.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/compression_and_codec/web_streaming.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/interface.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/photometric/brightness_contrast.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/photometric/color_temperature.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/photometric/gamma.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/augmentation_classes/photometric/saturation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/demo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utilities/data_formatting.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utilities/demo_utilities.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utilities/load_save_image.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/utilities/print_histogram.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataAugmentation.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataAugmentation.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/data_augmentation/augmentation_classes/factory.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/data_augmentation/augmentation_classes/factory.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength1.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength1.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength10.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength10.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength2.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength2.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength3.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength3.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength4.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength4.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength5.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength5.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength7.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength7.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength8.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength8.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001/strength9.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001/strength9.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000001_strength6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000001_strength6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000002_strength6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000002_strength6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_results/000003_strength6.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/test_results/000003_strength6.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_augmentation.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_augmentation.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/en_sw.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/mtu_snippet.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/sw_en.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/sw_en_v2_sample.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/swahili-immersive-dictionary-full.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/swahili-immersive-dictionary-raw-500.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/swahili-immersive-dictionary-single-col.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/data/dictionary/swahili-immersive-dictionary.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/fonts.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/fonts.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/immersive_dictionary.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/immersive_dictionary.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/immersive_dictionary_layout_analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/immersive_dictionary_layout_analysis.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/section_definition.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/section_definition.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/section_tokenizer.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/section_tokenizer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/symbols.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/dictionary/symbols.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/column_anchor.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/column_anchor.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/pdf_reader.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/pdf_reader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/smart_models.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/smart_models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/utilities.py" beforeDir="false" afterPath="$PROJECT_DIR$/../swahili_ai/src/swahili_ai/file_IO/PDF/utilities.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,30 +70,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.demo.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/filippo/projects/dataAugmentation/utilities/demo_utilities.py&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.demo.executor": "Run",
+    "Python.download_test_images.executor": "Run",
+    "Python.test_augmentation.executor": "Run",
+    "Python.test_celeba_augmentation.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "blurNoise",
+    "last_opened_file_path": "/home/filippo/projects/dataAugmentation/src",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/augmentation_classes/photometric" />
       <recent name="$PROJECT_DIR$/augmentation_classes" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.test_augmentation">
     <configuration name="demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="dataAugmentation" />
       <option name="ENV_FILES" value="" />
@@ -102,6 +121,32 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="test_augmentation" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="dataAugmentation" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/test_augmentation.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.test_augmentation" />
+      <item itemvalue="Python.demo" />
+    </list>
     <recent_temporary>
       <list>
         <item itemvalue="Python.demo" />
@@ -111,7 +156,6 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-PY-252.28238.29" />
         <option value="bundled-python-sdk-a101402ee41c-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28238.29" />
       </set>
     </attachedChunks>

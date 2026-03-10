@@ -18,6 +18,10 @@ from data_augmentation.augmentation_classes.compression_and_codec.bitrate_reduct
 from data_augmentation.augmentation_classes.compression_and_codec.jpeg_compression import JpegCompression
 from data_augmentation.augmentation_classes.compression_and_codec.H26 import H26xRecompression
 from data_augmentation.augmentation_classes.compression_and_codec.web_streaming import WebStreamingArtifacts
+from data_augmentation.augmentation_classes.blur_and_noise.gaussian_blur import GaussianBlur
+from data_augmentation.augmentation_classes.blur_and_noise.gaussian_noise import GaussianNoise
+from data_augmentation.augmentation_classes.frequency_domain.fft_masking import FFTMasking
+from data_augmentation.augmentation_classes.frequency_domain.bandpass_perturbation import BandpassPerturbation
 from data_augmentation.utilities.data_formatting import ensure_uint8
 
 
@@ -26,6 +30,8 @@ class AugmentationType(Enum):
 
     PHOTOMETRIC = "photometric"
     COMPRESSION_AND_CODEC = "compression_and_codec"
+    BLUR_AND_NOISE = "blur_and_noise"
+    FREQUENCY_DOMAIN = "frequency_domain"
 
 
 _DEFAULT_KWARGS: dict[Type[Augmentation], dict] = {
@@ -37,6 +43,10 @@ _DEFAULT_KWARGS: dict[Type[Augmentation], dict] = {
     JpegCompression: {},
     H26xRecompression: {},
     WebStreamingArtifacts: {},
+    GaussianBlur: {},
+    GaussianNoise: {},
+    FFTMasking: {},
+    BandpassPerturbation: {},
 }
 
 _REGISTRY: dict[AugmentationType, list[Type[Augmentation]]] = {
@@ -51,6 +61,14 @@ _REGISTRY: dict[AugmentationType, list[Type[Augmentation]]] = {
         H26xRecompression,
         WebStreamingArtifacts,
         BitrateReduction,
+    ],
+    AugmentationType.BLUR_AND_NOISE: [
+        GaussianBlur,
+        GaussianNoise,
+    ],
+    AugmentationType.FREQUENCY_DOMAIN: [
+        FFTMasking,
+        BandpassPerturbation,
     ],
 }
 

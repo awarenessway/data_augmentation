@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/dataAugmentation.iml" filepath="$PROJECT_DIR$/.idea/dataAugmentation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../swahili_ai/.idea/swahili_ai.iml" filepath="$PROJECT_DIR$/../swahili_ai/.idea/swahili_ai.iml" />
     </modules>
   </component>
 </project>
